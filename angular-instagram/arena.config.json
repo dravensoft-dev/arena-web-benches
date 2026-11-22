@@ -2,7 +2,6 @@
   "stylePlugins": [
     "./design/instagram"
   ],
-  "gradientMark": true,
   "palettes": [
     {
       "name": "dark",

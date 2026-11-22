@@ -13,7 +13,7 @@
   grid-template-columns: var(--layout-sidebar) minmax(0, 1fr);
   min-block-size: 100dvh;
   background: var(--fill-page);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 /* ---- primary nav ---- */
@@ -59,7 +59,7 @@
   border: 0;
   border-radius: var(--r-control);
   background: transparent;
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   font: inherit;
   font-size: var(--fs-md);
   cursor: pointer;
@@ -142,7 +142,7 @@
   text-overflow: ellipsis;
   white-space: nowrap;
   font-size: var(--dz-text-2xs);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 .story__name:empty { display: none; }
@@ -162,7 +162,7 @@
 .post__line { display: flex; align-items: center; gap: var(--sp-2); }
 .post__dot,
 .post__when { font-size: var(--dz-text-md); color: var(--mute); }
-.post__place { font-size: var(--dz-text-2xs); color: var(--ink-body); }
+.post__place { font-size: var(--dz-text-2xs); color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent); }
 
 .handle {
   font-size: var(--dz-text); color: var(--ink-heading);
@@ -206,7 +206,7 @@
   inset-inline-end: var(--sp-3);
   padding: var(--sp-0) var(--sp-2);
   border-radius: var(--r-marker);
-  background: var(--overlay-media);
+  background: color-mix(in oklab, var(--overlay-media) var(--level-media), transparent);
   color: var(--ink-heading);
   font-size: var(--dz-text-2xs);
 }
@@ -251,7 +251,7 @@
 .post__comment {
   font-size: var(--dz-text);
   line-height: var(--lh-prose);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   max-inline-size: var(--measure-prose);
 }
 
@@ -278,7 +278,7 @@
   flex: 1;
   border: 0;
   background: transparent;
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   font: inherit;
   font-size: var(--dz-text);
   padding: var(--sp-2) 0;
@@ -315,12 +315,12 @@
 .profile__row { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; }
 .profile__row .handle { font-size: var(--fs-lg); }
 
-.profile__stats { display: flex; gap: var(--sp-8); font-size: var(--fs-md); color: var(--ink-body); }
+.profile__stats { display: flex; gap: var(--sp-8); font-size: var(--fs-md); color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent); }
 .profile__stats strong { font-weight: var(--fw-bold); }
 
 .profile__bio { display: grid; gap: var(--sp-1); max-inline-size: var(--measure-prose); }
 .profile__name { font-size: var(--dz-text); font-weight: var(--fw-bold); color: var(--ink-heading); }
-.profile__blurb { font-size: var(--dz-text); line-height: var(--lh-prose); color: var(--ink-body); }
+.profile__blurb { font-size: var(--dz-text); line-height: var(--lh-prose); color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent); }
 .profile__link { font-size: var(--dz-text); color: var(--color-info); font-weight: var(--fw-bold); text-decoration: none; }
 
 /* ---- highlights ---- */
@@ -343,7 +343,7 @@
 
 .hl__ring--new { border-style: dashed; }
 .hl__img { inline-size: 100%; block-size: 100%; object-fit: var(--fit-media); }
-.hl__label { font-size: var(--dz-text-2xs); color: var(--ink-body); }
+.hl__label { font-size: var(--dz-text-2xs); color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent); }
 
 /* ---- profile tabs and grid ---- */
 
@@ -406,7 +406,7 @@
   align-items: center;
   justify-content: center;
   gap: var(--sp-6);
-  background: var(--overlay-media);
+  background: color-mix(in oklab, var(--overlay-media) var(--level-media), transparent);
   opacity: 0;
   transition: opacity var(--dur-hover) var(--ease-hover);
   color: var(--ink-heading);
@@ -468,12 +468,12 @@
   min-block-size: 100dvh;
   padding: var(--sp-6) var(--gutter);
   background: var(--fill-page);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 .auth__fields { display: grid; gap: var(--sp-4); }
 .auth__lede { font-size: var(--dz-text); line-height: var(--lh-prose); color: var(--mute); }
-.auth__alt { font-size: var(--dz-text); color: var(--ink-body); }
+.auth__alt { font-size: var(--dz-text); color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent); }
 .auth__link { color: var(--color-info); font-weight: var(--fw-bold); text-decoration: none; }
 
 .wordmark { display: flex; align-items: center; justify-content: center; gap: var(--sp-2); }
