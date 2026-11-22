@@ -35,7 +35,7 @@ is in [`CLAUDE.md`](./CLAUDE.md).
 ## The measurement
 
 Every half is read with `bun run report`, which runs `arena build`, `arena check`, `arena audit`
-and `arena usage` over `src` and `design`, against Arena develop at `db1a0064`, the pre-release of
+and `arena usage` over `src` and `design`, against Arena develop at `8a8a4f43`, the pre-release of
 14.0.0, which `bun scripts/vendor.ts` packs into `vendor/` under the package version 13.0.0. The
 two halves of every pair agree on both figures below, which is the claim the paired mock exists to
 test.
@@ -105,38 +105,7 @@ rather than a sheet.
 
 ## Open findings
 
-Ordered by how much an adopter loses: a control drawn other than the contract says first, then the
-pages that send an adopter to guess or to try twice, then the sentences that are imprecise without
-breaking anything. At equal weight a page comes before the code.
-
-### The CDK sheet of the Angular package opens with an instruction to import a file the package does not carry
-
-Kind: documentation
-
-- **In Arena**: the header comment of `frameworks/angular/theme/arena-cdk.css`, which the Angular
-  package ships as `css/arena-cdk.css` and which `arena build` copies into
-  `arena.package.generated.css`.
-- **What it does**: the comment opens "frameworks/angular/theme/arena-cdk.css: the CDK overlay's
-  structural CSS, and no rule of Arena's. Import this ONCE from the app's global stylesheet,
-  alongside arena-tailwind.css, whenever the app uses an Arena primitive that anchors a panel on
-  @angular/cdk/overlay". The path is the one of an Arena checkout, the package holds no
-  `arena-tailwind.css`, and the comment closes "The package's css/arena-cdk.css carries the CDK's own
-  rules in place of the import below", which names the file it sits in.
-- **What it should do**: `skills/design/references/install.md`, "How do I import the stylesheets in
-  Angular?", says "`arena.package.generated.css` carries the rules of `css/arena-cdk.css` ... Write
-  the import yourself only under `--no-import`". The sheet an adopter opens says the same, under the
-  name the package gives it.
-- **Reproduce**: in an Angular half, `head -3 node_modules/@dravensoft/arena-angular/css/arena-cdk.css`
-  and `grep -n "Import this ONCE" src/arena.package.generated.css`; then
-  `find node_modules/@dravensoft/arena-angular -name arena-tailwind.css`, which prints nothing.
-- **Benches**: every Angular half, read in Superhuman; React ships no such sheet. The three prompts
-  and the served corpus already give the instruction of `install.md`.
-- **Correction**: the comment names the sheet by its package path, drops the import instruction and
-  says the package sheet carries these rules, so a project imports `css/arena-cdk.css` only under
-  `--no-import`.
-- **Closed when**: the shipped `css/arena-cdk.css` and the copy inside `arena.package.generated.css`
-  name no repository path and no `arena-tailwind.css`, and agree with `install.md`.
-- **The bench**: nothing. No Angular half imports the sheet.
+None. Every figure on this page is read from Arena develop at `8a8a4f43`.
 
 ## Answered
 
