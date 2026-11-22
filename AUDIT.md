@@ -62,10 +62,8 @@ rules reach nothing the half draws, Duolingo's `input.field`, `input.label` and 
 channels a `colorId` hands over, and Instagram sets a destructive menu row apart through
 `data-arena-destructive` on `menu.item`.
 
-**Fifteen of the sixteen build.** `build` runs `arena audit --strict=audit` first, and no half
-reports a finding. React Grafana passes its audit and compiles, and `next build` then stops with
-`SecurityFatalError`, the advisory gate of Next.js 16.4.3. The gate is the bundler's and not
-Arena's, and the pin is this repository's plumbing.
+**All sixteen build.** `build` runs `arena audit --strict=audit` first, and no half reports a
+finding.
 
 **Every half answers every role the kernel asks for.** `arena build` stops on no unanswered role
 in any half. Every half leaves the same nineteen roles to Arena's default, and `arena build` names
