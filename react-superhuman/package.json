@@ -37,7 +37,7 @@
     "packageExports": true
   },
   "dependencies": {
-    "@dravensoft/arena-react": "13.0.0",
+    "@dravensoft/arena-react": "file:../vendor/dravensoft-arena-react-13.0.0.tgz",
     "react": "18.3.1",
     "react-dom": "18.3.1"
   },
