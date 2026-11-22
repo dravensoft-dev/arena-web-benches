@@ -8,7 +8,7 @@
   grid-template-columns: calc(var(--layout-sidebar) * 1.1) minmax(0, 1fr);
   min-block-size: 100dvh;
   background: var(--fill-page);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 /* ---- nav ---- */
@@ -38,7 +38,7 @@
   border: var(--bw-control) solid transparent;
   border-radius: var(--r-control);
   background: transparent;
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   font-family: var(--ff-heading);
   font-size: var(--dz-text);
   font-weight: var(--fw-heading);
@@ -239,7 +239,7 @@
   grid-template-rows: auto minmax(0, 1fr) auto;
   min-block-size: 100dvh;
   background: var(--fill-page);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 .lesson__top {
@@ -285,7 +285,7 @@
   align-items: center;
   gap: var(--sp-4);
   font-size: var(--fs-h4);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 .speak {
