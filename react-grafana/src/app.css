@@ -8,7 +8,7 @@
   grid-template-columns: var(--layout-sidebar) minmax(0, 1fr);
   min-block-size: 100dvh;
   background: var(--fill-page);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 .rail {
