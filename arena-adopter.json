@@ -61,7 +61,7 @@
       "heading": "Grafana",
       "links": [
         {
-          "label": "React, built with Next.js 16.4.3",
+          "label": "React, built with Next.js 16.4.6",
           "href": "grafana/react/"
         },
         {
