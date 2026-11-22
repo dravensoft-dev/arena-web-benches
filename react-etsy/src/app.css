@@ -47,7 +47,7 @@
 }
 
 .cats__link {
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   text-decoration: none;
   font-size: var(--dz-text-md);
   white-space: nowrap;
@@ -82,7 +82,7 @@
 
 .results__sub {
   margin: var(--sp-1) 0 0;
-  color: var(--ink-muted);
+  color: color-mix(in oklab, var(--ink-muted) var(--level-ink-muted), transparent);
   font-size: var(--dz-text-md);
   line-height: var(--lh-prose);
 }
@@ -103,7 +103,7 @@
 
 .results__price { inline-size: 100%; max-inline-size: calc(var(--sp-24) * 4); }
 
-.results__none { color: var(--ink-muted); line-height: var(--lh-prose); margin: 0; }
+.results__none { color: color-mix(in oklab, var(--ink-muted) var(--level-ink-muted), transparent); line-height: var(--lh-prose); margin: 0; }
 
 /* A placeholder stands for a card at the narrowest the grid lets one get, which is the height a
    picture of the card's own proportion takes there. */
@@ -121,7 +121,7 @@
   display: grid;
   gap: var(--sp-3);
   text-decoration: none;
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   border-radius: var(--r-media);
 }
 
@@ -144,7 +144,7 @@
 
 .card__link:hover .card__title { text-decoration: underline; }
 
-.card__shop { font-size: var(--dz-text-2xs); color: var(--ink-muted); }
+.card__shop { font-size: var(--dz-text-2xs); color: color-mix(in oklab, var(--ink-muted) var(--level-ink-muted), transparent); }
 
 .card__ship {
   font-size: var(--dz-text-2xs);
@@ -167,7 +167,7 @@
   padding: 0;
   border-radius: var(--r-control);
   border: var(--bw-control) solid var(--edge-control-quiet);
-  background: var(--overlay-media);
+  background: color-mix(in oklab, var(--overlay-media) var(--level-media), transparent);
   color: var(--ink-heading);
   font-size: var(--fs-md);
   cursor: pointer;
@@ -218,7 +218,7 @@
 /* A rating is a value rather than a state, and no colour role names one: a status colour here
    would say the rating IS a warning. The mark carries it instead, filled against outlined. */
 .stars__row { display: inline-flex; gap: calc(var(--sp-1) / 2); color: var(--ink-heading); font-size: var(--dz-text-2xs); }
-.stars__count { font-size: var(--dz-text-2xs); color: var(--ink-muted); }
+.stars__count { font-size: var(--dz-text-2xs); color: color-mix(in oklab, var(--ink-muted) var(--level-ink-muted), transparent); }
 
 .price { display: flex; align-items: baseline; gap: var(--sp-2); flex-wrap: wrap; }
 
@@ -232,7 +232,7 @@
 
 .price[data-size='lg'] .price__now { font-size: var(--fs-h2); line-height: var(--lh-heading); }
 
-.price__was { font-size: var(--dz-text-md); color: var(--ink-muted); }
+.price__was { font-size: var(--dz-text-md); color: color-mix(in oklab, var(--ink-muted) var(--level-ink-muted), transparent); }
 
 .price__off {
   font-size: var(--dz-text-2xs);
@@ -314,9 +314,9 @@
   color: var(--ink-heading);
 }
 
-.foot__link { color: var(--ink-body); font-size: var(--dz-text-md); }
+.foot__link { color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent); font-size: var(--dz-text-md); }
 
-.basket__empty { color: var(--ink-muted); line-height: var(--lh-prose); margin: 0; }
+.basket__empty { color: color-mix(in oklab, var(--ink-muted) var(--level-ink-muted), transparent); line-height: var(--lh-prose); margin: 0; }
 
 /* ---- the phone ---- */
 
