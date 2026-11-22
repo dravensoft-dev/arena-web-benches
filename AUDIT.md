@@ -35,7 +35,7 @@ is in [`CLAUDE.md`](./CLAUDE.md).
 ## The measurement
 
 Every half is read with `bun run report`, which runs `arena build`, `arena check`, `arena audit`
-and `arena usage` over `src` and `design`, against Arena develop at `8a8a4f43`, the pre-release of
+and `arena usage` over `src` and `design`, against Arena develop at `b9b226f4`, the pre-release of
 14.0.0, which `bun scripts/vendor.ts` packs into `vendor/` under the package version 13.0.0. The
 two halves of every pair agree on both figures below, which is the claim the paired mock exists to
 test.
@@ -105,7 +105,7 @@ rather than a sheet.
 
 ## Open findings
 
-None. Every figure on this page is read from Arena develop at `8a8a4f43`.
+None. Every figure on this page is read from Arena develop at `b9b226f4`.
 
 ## Answered
 
