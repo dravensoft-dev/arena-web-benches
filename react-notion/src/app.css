@@ -9,7 +9,7 @@
   grid-template-columns: var(--layout-sidebar) minmax(0, 1fr);
   block-size: 100dvh;
   background: var(--fill-page);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 /* ---- sidebar ---- */
@@ -203,7 +203,7 @@
   display: flex;
   align-items: center;
   gap: var(--sp-2);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 /* ---- blocks ---- */
@@ -216,7 +216,7 @@
 .block--list {
   font-size: var(--fs-md);
   line-height: var(--lh-prose);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   max-inline-size: var(--measure-prose);
 }
 
@@ -240,7 +240,7 @@
   grid-template-columns: var(--sp-6) minmax(0, 1fr);
 }
 
-.list__marker { color: var(--ink-body); text-align: center; }
+.list__marker { color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent); text-align: center; }
 .list__marker--num { font-variant-numeric: tabular-nums; }
 
 .block--todo[data-done='yes'] { opacity: 0.55; text-decoration: line-through; }
@@ -250,7 +250,7 @@
   padding-inline-start: var(--sp-4);
   font-size: var(--fs-md);
   line-height: var(--lh-prose);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   margin-block: var(--sp-4);
   max-inline-size: var(--measure-prose);
 }
@@ -267,7 +267,7 @@
 }
 
 .callout__icon { font-size: var(--icon-lg); color: var(--ink-heading); }
-.callout__text { font-size: var(--fs-md); line-height: var(--lh-prose); color: var(--ink-body); }
+.callout__text { font-size: var(--fs-md); line-height: var(--lh-prose); color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent); }
 
 .block--toggles { max-inline-size: var(--measure-prose); margin-block: var(--sp-2); }
 
@@ -299,7 +299,7 @@
   font-family: var(--font-mono);
   font-size: var(--dz-text-md);
   line-height: var(--lh-body);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   overflow-x: auto;
 }
 
