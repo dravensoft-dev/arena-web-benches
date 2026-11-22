@@ -23,7 +23,7 @@
   "packages": {
     "@benches/kit": ["@benches/kit@file:../bench-kit/src", {}],
 
-    "@dravensoft/arena-react": ["@dravensoft/arena-react@../vendor/dravensoft-arena-react-13.0.0.tgz", { "dependencies": { "@phosphor-icons/core": "^2.1.1", "harfbuzzjs": "^1.6.4", "wawoff2": "^2.0.1" }, "peerDependencies": { "react": "^18 || ^19", "react-dom": "^18 || ^19" }, "bin": { "arena": "./bin/arena.mjs" } }, "sha512-GiRWBhhBwlYzFjVL9b/7nR531C6z5aI9VD1cwNoSd/gXqTGuLYygVSIu5MVs7uB4MInjyP3w4ZMxBnqz+CvuhQ=="],
+    "@dravensoft/arena-react": ["@dravensoft/arena-react@../vendor/dravensoft-arena-react-13.0.0.tgz", { "dependencies": { "@phosphor-icons/core": "^2.1.1", "harfbuzzjs": "^1.6.4", "wawoff2": "^2.0.1" }, "peerDependencies": { "react": "^18 || ^19", "react-dom": "^18 || ^19" }, "bin": { "arena": "./bin/arena.mjs" } }, "sha512-Poue/yzQ2S51Ieof4niuzRWpO/Ta1PoFcfLcYynJYgfXlM08kvJRwFnXx13sHRUph6F2nyLUB49Id7Pxx05zOQ=="],
 
     "@esbuild/aix-ppc64": ["@esbuild/aix-ppc64@0.28.2", "", { "os": "aix", "cpu": "ppc64" }, "sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ=="],
 
