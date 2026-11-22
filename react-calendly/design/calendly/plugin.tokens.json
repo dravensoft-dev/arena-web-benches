@@ -590,7 +590,7 @@
     "$value": "{color.error}"
   },
   "hue-danger-fill-strong": {
-    "$type": "keyword",
+    "$type": "color",
     "$value": "transparent"
   },
   "hue-danger-fill-soft": {
@@ -644,14 +644,6 @@
   "hue-info-fill-soft": {
     "$type": "color",
     "$value": "{color.info}"
-  },
-  "fill-confirm-final": {
-    "$type": "color",
-    "$value": "{color.error-fill}"
-  },
-  "ink-confirm-final": {
-    "$type": "color",
-    "$value": "{color.error-content}"
   },
   "size-sm-control-h": {
     "$type": "dimension",
@@ -1304,5 +1296,29 @@
       "value": 10,
       "unit": "px"
     }
+  },
+  "fill-control": {
+    "$type": "color",
+    "$value": "{color.neutral}"
+  },
+  "fill-control-on": {
+    "$type": "color",
+    "$value": "{color.primary}"
+  },
+  "fill-knob": {
+    "$type": "color",
+    "$value": "{color.primary-content}"
+  },
+  "fill-knob-off": {
+    "$type": "color",
+    "$value": "{color.neutral-content}"
+  },
+  "ink-knob": {
+    "$type": "color",
+    "$value": "{color.primary}"
+  },
+  "ink-knob-off": {
+    "$type": "color",
+    "$value": "{color.neutral}"
   }
 }

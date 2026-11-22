@@ -7,7 +7,7 @@
 .page {
   min-block-size: 100dvh;
   background: var(--fill-page);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   padding: var(--sp-6) var(--gutter) var(--sp-16);
 }
 
@@ -62,7 +62,7 @@
   margin: 0;
   font-size: var(--dz-text);
   line-height: var(--lh-prose);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   max-inline-size: var(--measure-prose);
 }
 
@@ -118,7 +118,7 @@
   border: var(--bw-control) solid transparent;
   border-radius: var(--r-control);
   background: transparent;
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   font: inherit;
   font-size: var(--dz-text-md);
   font-weight: var(--fw-control);
@@ -126,7 +126,7 @@
   transition: background var(--dur-hover) var(--ease-hover);
 }
 
-.cal__day[data-open='false'] { color: color-mix(in oklab, var(--ink-muted) 38%, transparent); cursor: default; }
+.cal__day[data-open='false'] { color: color-mix(in oklab, var(--ink-muted) var(--level-ink-muted), transparent); cursor: default; }
 .cal__day[data-muted='yes'] { visibility: hidden; }
 .cal__day[data-open='true'] { background: var(--fill-hover); color: var(--color-primary); }
 .cal__day[data-open='true']:hover { border-color: var(--edge-control); }
@@ -183,7 +183,7 @@
   margin: 0;
   font-size: var(--dz-text);
   line-height: var(--lh-prose);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
   max-inline-size: var(--measure-prose);
 }
 
@@ -265,7 +265,7 @@
   overflow-wrap: anywhere;
   font-family: var(--font-mono);
   font-size: var(--dz-text-md);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 @media (width < 60rem) {
