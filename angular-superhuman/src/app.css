@@ -8,7 +8,7 @@
   grid-template-columns: var(--layout-sidebar) minmax(20rem, 24rem) minmax(0, 1fr);
   min-block-size: 100dvh;
   background: var(--fill-page);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 /* ---- the rail ---- */
@@ -134,7 +134,7 @@
 
 .row__snippet {
   font-size: var(--dz-text-md);
-  color: color-mix(in oklab, var(--ink-muted) 58%, transparent);
+  color: color-mix(in oklab, var(--ink-muted) var(--level-ink-muted), transparent);
   overflow: hidden;
   text-overflow: ellipsis;
 }
@@ -187,7 +187,7 @@
   margin: 0;
   font-size: var(--dz-text);
   line-height: var(--lh-prose);
-  color: var(--ink-body);
+  color: color-mix(in oklab, var(--ink-body) var(--level-ink-body), transparent);
 }
 
 .read__files { display: flex; gap: var(--sp-3); flex-wrap: wrap; }
