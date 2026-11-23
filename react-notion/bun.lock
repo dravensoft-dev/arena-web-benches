@@ -5,7 +5,7 @@
     "": {
       "name": "react-notion-bench",
       "dependencies": {
-        "@dravensoft/arena-react": "file:../vendor/dravensoft-arena-react-13.0.0.tgz",
+        "@dravensoft/arena-react": "14.0.0",
         "react": "18.3.1",
         "react-dom": "18.3.1",
       },
@@ -18,7 +18,7 @@
   "packages": {
     "@benches/kit": ["@benches/kit@file:../bench-kit/src", {}],
 
-    "@dravensoft/arena-react": ["@dravensoft/arena-react@../vendor/dravensoft-arena-react-13.0.0.tgz", { "dependencies": { "@phosphor-icons/core": "^2.1.1", "harfbuzzjs": "^1.6.4", "wawoff2": "^2.0.1" }, "peerDependencies": { "react": "^18 || ^19", "react-dom": "^18 || ^19" }, "bin": { "arena": "./bin/arena.mjs" } }, "sha512-nwoJ6DM1Ggr5/8JKj4pR6ZPBVS2S46UEgAtPTlXeYqNrE7GPXNV8ITldk7aCv3SMCsqRySUcb5MZzIT5LA2ZjQ=="],
+    "@dravensoft/arena-react": ["@dravensoft/arena-react@14.0.0", "", { "dependencies": { "@phosphor-icons/core": "^2.1.1", "harfbuzzjs": "^1.6.4", "wawoff2": "^2.0.1" }, "peerDependencies": { "react": "^18 || ^19", "react-dom": "^18 || ^19" }, "bin": { "arena": "bin/arena.mjs" } }, "sha512-YssdpE5xuvF1OYv+odEQ0nSdUj1Xp7IKkKqr5F1S+FOp22HxBeVb7SpNQAjqrM4kCOWUWFnfi7K3CNsbVjjHzA=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.155.0", "", {}, "sha512-SeE8JPwW1xs1tHeNycjUtUBdhorRa8o4jlvjwk49R7/Z291i+4DQa7JJIgOm/TaYQZx+QrPQbVJ/9c8dMIZN8Q=="],
 
