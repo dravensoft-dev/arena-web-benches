@@ -35,7 +35,7 @@ is in [`CLAUDE.md`](./CLAUDE.md).
 ## The measurement
 
 Every half is read with `bun run report`, which runs `arena build`, `arena check`, `arena audit`
-and `arena usage` over `src` and `design`, against Arena 14.0.0 from npm. The
+and `arena usage` over `src` and `design`, against Arena 14.0.1 from npm. The
 two halves of every pair agree on both figures below, which is the claim the paired mock exists to
 test.
 

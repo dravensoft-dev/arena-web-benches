@@ -10,7 +10,7 @@
         "@angular/compiler": "22.2.3",
         "@angular/core": "22.2.3",
         "@angular/platform-browser": "22.2.3",
-        "@dravensoft/arena-angular": "14.0.0",
+        "@dravensoft/arena-angular": "14.0.1",
         "rxjs": "7.8.2",
         "tslib": "2.8.1",
       },
@@ -99,7 +99,7 @@
 
     "@discoveryjs/json-ext": ["@discoveryjs/json-ext@0.6.3", "", {}, "sha512-4B4OijXeVNOPZlYA2oEwWOTkzyltLao+xbotHQeqN++Rv27Y6s818+n2Qkp8q+Fxhn0t/5lA5X1Mxktud8eayQ=="],
 
-    "@dravensoft/arena-angular": ["@dravensoft/arena-angular@14.0.0", "", { "dependencies": { "@phosphor-icons/core": "^2.1.1", "harfbuzzjs": "^1.6.4", "tslib": "^2.8.1", "wawoff2": "^2.0.1" }, "peerDependencies": { "@angular/cdk": ">=20", "@angular/common": ">=20", "@angular/core": ">=20", "@angular/forms": ">=20", "@angular/platform-browser": ">=20", "@angular/router": ">=20" }, "optionalPeers": ["@angular/forms", "@angular/router"], "bin": { "arena": "bin/arena.mjs" } }, "sha512-F1d1IGR+N7Jd4OH2yNb1fNmMiXAP6LUXxMFZOfMoB+ZvUX9HLEzOS/wgA6/wkD9loR6ILKswbmZ4IKeodIJtZw=="],
+    "@dravensoft/arena-angular": ["@dravensoft/arena-angular@14.0.1", "", { "dependencies": { "@phosphor-icons/core": "^2.1.1", "harfbuzzjs": "^1.6.4", "tslib": "^2.8.1", "wawoff2": "^2.0.1" }, "peerDependencies": { "@angular/cdk": ">=20", "@angular/common": ">=20", "@angular/core": ">=20", "@angular/forms": ">=20", "@angular/platform-browser": ">=20", "@angular/router": ">=20" }, "optionalPeers": ["@angular/forms", "@angular/router"], "bin": { "arena": "bin/arena.mjs" } }, "sha512-6rzruYfakSu7qwGydugoKuDhrHg3Mxfz7JNGG8Z8a0i/nchwKbg0+d6+1G5CToAV9iZCJMXB70utDh3snQxCtQ=="],
 
     "@emnapi/core": ["@emnapi/core@1.4.5", "", { "dependencies": { "@emnapi/wasi-threads": "1.0.4", "tslib": "^2.4.0" } }, "sha512-XsLw1dEOpkSX/WucdqUhPWP7hDxSvZiY+fsUC14h+FtQ2Ifni4znbBt8punRX+Uj2JG/uDb8nEHVKvrVlvdZ5Q=="],
 

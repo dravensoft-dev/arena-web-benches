@@ -5,7 +5,7 @@
     "": {
       "name": "react-duolingo-bench",
       "dependencies": {
-        "@dravensoft/arena-react": "14.0.0",
+        "@dravensoft/arena-react": "14.0.1",
         "react": "18.3.1",
         "react-dom": "18.3.1",
       },
@@ -17,7 +17,7 @@
   "packages": {
     "@benches/kit": ["@benches/kit@file:../bench-kit/src", {}],
 
-    "@dravensoft/arena-react": ["@dravensoft/arena-react@14.0.0", "", { "dependencies": { "@phosphor-icons/core": "^2.1.1", "harfbuzzjs": "^1.6.4", "wawoff2": "^2.0.1" }, "peerDependencies": { "react": "^18 || ^19", "react-dom": "^18 || ^19" }, "bin": { "arena": "bin/arena.mjs" } }, "sha512-YssdpE5xuvF1OYv+odEQ0nSdUj1Xp7IKkKqr5F1S+FOp22HxBeVb7SpNQAjqrM4kCOWUWFnfi7K3CNsbVjjHzA=="],
+    "@dravensoft/arena-react": ["@dravensoft/arena-react@14.0.1", "", { "dependencies": { "@phosphor-icons/core": "^2.1.1", "harfbuzzjs": "^1.6.4", "wawoff2": "^2.0.1" }, "peerDependencies": { "react": "^18 || ^19", "react-dom": "^18 || ^19" }, "bin": { "arena": "bin/arena.mjs" } }, "sha512-FfgK/Pp+9jbtAT52p2M2zBO0Nb5nRbKXEraaSShy/VcPJTndb9jR8F6w3DBXf7wYSLsfSE/qI4K0ZojA9NATIg=="],
 
     "@phosphor-icons/core": ["@phosphor-icons/core@2.1.1", "", {}, "sha512-v4ARvrip4qBCImOE5rmPUylOEK4iiED9ZyKjcvzuezqMaiRASCHKcRIuvvxL/twvLpkfnEODCOJp5dM4eZilxQ=="],
 
