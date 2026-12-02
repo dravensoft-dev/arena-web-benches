@@ -104,7 +104,7 @@ rather than a sheet.
 
 ## Open findings
 
-None. Every figure on this page is read from Arena 14.0.0 from npm.
+None. Every figure on this page is read from Arena 14.0.1 from npm.
 
 ## Answered
 
